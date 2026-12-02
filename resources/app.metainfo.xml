@@ -42,6 +42,19 @@
   </keywords>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="1.12.0" date="2026-12-02">
+      <description>
+        <p>Release 1.12.0 includes the following changes:</p>
+        <ul>
+          <li>deps(cargo): bump libcosmic from `7cd76ae` to `be7937d`</li>
+          <li>deps(cargo): bump rust-embed from 8.13.0 to 8.14.0 in the rust-dependencies group</li>
+          <li>deps(actions): bump peter-evans/create-pull-request from 8.1.1 to 8.1.3</li>
+          <li>deps(cargo): bump nix from 0.31.3 to 0.32.0</li>
+          <li>deps(cargo): bump libcosmic from `be7937d` to `009fb9d`</li>
+          <li>deps(build): bump tomlkit from 0.15.2 to 0.15.3 in the python-build-dependencies group</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.11.0" date="2026-11-06">
       <description>
         <p>Release 1.11.0 includes the following changes:</p>
